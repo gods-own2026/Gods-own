@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GODS OWN — Admin</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="admin-body">
+  <div id="loginView" class="login-wrap">
+    <div class="login-card">
+      <div class="admin-logo">♛ GODS OWN</div>
+      <p class="muted">Admin Panel</p>
+      <form id="loginForm">
+        <label>Username<input id="username" value="admin" autocomplete="username" required></label>
+        <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+        <button class="primary-btn" type="submit">LOGIN</button>
+        <div id="loginError" class="error"></div>
+      </form>
+    </div>
+  </div>
+
+  <div id="dashboard" class="dashboard hidden">
+    <aside class="sidebar">
+      <div class="side-brand">♛ <b>GODS OWN</b></div>
+      <div class="side-title">ADMIN PANEL</div>
+      <a class="side-link active">⌂ &nbsp; Dashboard</a>
+      <a class="side-link" href="#resultBox">✎ &nbsp; Today's Result</a>
+      <a class="side-link" href="#resultBox">▣ &nbsp; Schedule Result</a>
+      <button id="logout" class="side-link logout">↪ &nbsp; Logout</button>
+    </aside>
+
+    <section class="admin-main">
+      <header class="admin-header">
+        <div>☰ &nbsp; <b>Dashboard</b></div>
+        <div>Admin ◉</div>
+      </header>
+
+      <div class="admin-content">
+        <div id="notice" class="notice success">✓ Ready.</div>
+
+        <div class="admin-grid">
+          <section id="resultBox" class="panel">
+            <h2>Today's / Scheduled Lottery Result</h2>
+            <p class="muted">Enter a 6-digit result. If you enter tomorrow's date, it will automatically become visible at 4:00 PM on that date.</p>
+
+            <label>Date
+              <input id="resultDate" type="date">
+            </label>
+
+            <label>Lottery Result
+              <input id="resultInput" class="result-input" inputmode="numeric" maxlength="6" placeholder="000000">
+            </label>
+
+            <div class="button-row">
+              <button id="saveBtn" class="primary-btn">SAVE / UPDATE RESULT</button>
+              <button id="clearBtn" class="danger-btn">CLEAR</button>
+            </div>
+          </section>
+
+          <section class="panel">
+            <h2>Today's Information</h2>
+            <div class="info-row"><span>Date</span><b id="infoDate">—</b></div>
+            <div class="info-row"><span>Status</span><b id="infoStatus" class="badge">—</b></div>
+            <div class="info-row"><span>Publish Time</span><b>4:00 PM</b></div>
+            <div class="info-row"><span>Timezone</span><b>Asia/Kolkata</b></div>
+          </section>
+        </div>
+
+        <div class="schedule-panel">
+          <div>
+            <b>Automatic publishing</b>
+            <p class="muted">Customers see no result before 4:00 PM. At 4:00 PM, the saved result for that date becomes public automatically.</p>
+          </div>
+          <span class="clock-badge">◷ 4:00 PM</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="/admin.js"></script>
+</body>
+</html>
