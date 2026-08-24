@@ -1,0 +1,17 @@
+{
+  "name": "gods-own-lottery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GODS OWN daily lottery result website with 4 PM automatic publishing.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "cookie-session": "^2.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0"
+  }
+}
