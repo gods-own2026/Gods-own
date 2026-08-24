@@ -1,1 +1,0 @@
-Open /admin in a browser. The server serves admin.html for that route.
